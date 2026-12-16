@@ -30,6 +30,6 @@ Each campaign has 3 warm-up runs and 30 measured trials. Every trial is kept, in
 
 ## What testing does not show
 
-Automated tests and AI-assisted reviews do not replace an independent human review. The security and code reviews by a person are still outstanding. See [Limitations](https://github.com/Aditya123130/LinuxForge/wiki/Limitations).
+Automated checks do not replace an independent human review. The security and code reviews by a person are still outstanding. See [Limitations](https://github.com/Aditya123130/LinuxForge/wiki/Limitations).
 
 The [full test strategy](https://github.com/Aditya123130/LinuxForge/blob/v1.0.0/docs/test-strategy.md) is in the repository.
