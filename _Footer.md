@@ -1,0 +1,1 @@
+LinuxForge 1.0.0 · [Apache-2.0](https://github.com/Aditya123130/LinuxForge/blob/v1.0.0/LICENSE) · These pages match the [guides in the repository](https://github.com/Aditya123130/LinuxForge/tree/v1.0.0/docs), which are the reference if they differ.
